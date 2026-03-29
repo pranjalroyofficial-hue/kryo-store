@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kryo. | Premium Code Assets</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo-area">
+            <h1>Kryo.</h1>
+            <p>Next-Gen Code Assets</p>
+        </div>
+        
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Search templates, UI kits...">
+        </div>
+        
+        <div class="header-social-links">
+            <a href="#" target="_blank"><i class="fab fa-youtube"></i></a>
+            <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="#" target="_blank"><i class="fab fa-facebook"></i></a>
+        </div>
+    </header>
+
+    <div class="controls-section">
+        <div class="categories" id="categoryContainer">
+            <button class="active" onclick="setCategory('All', this)">All</button>
+            <button onclick="setCategory('Portfolio', this)">Portfolio</button>
+            <button onclick="setCategory('SaaS', this)">SaaS</button>
+            <button onclick="setCategory('Arcade', this)">Arcade</button>
+        </div>
+
+        <div class="filter-group">
+            <div class="price-filter">
+                <label>Max Price: <strong>₹<span id="priceValue">2000</span></strong></label>
+                <input type="range" id="priceRange" min="100" max="2000" value="2000" step="50" oninput="setPrice(this.value)">
+            </div>
+
+            <div class="sort-filter">
+                <select id="sortSelect" onchange="setSort(this.value)">
+                    <option value="popular">🔥 Most Viewed</option>
+                    <option value="low-high">Price: Low to High</option>
+                    <option value="high-low">Price: High to Low</option>
+                </select>
+            </div>
+        </div>
+    </div>
+
+    <div class="product-grid" id="productGrid">
+        </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
